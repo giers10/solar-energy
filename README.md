@@ -1,13 +1,13 @@
 
 # Der Sonne den Krieg erklären
 *Offensichtlicher Weise* gilt:  
-Wir können was sie kann, unser Licht ist besser als ihres, wir brauchen sie nicht.  
-Lasst uns die selbe Form der Gewalt gegen sie ausüben, wie sie es gegen uns tut. Wir müssen sie mindestens genau so stören wir sie uns, nein, wir müssen noch härter sein.  
-Die Sonne verstrahlt uns seit unfassbar langer Zeit. Ihre Anmaßung uns dadurch auch noch nötig zu sein ist blanker Hohn, gar Unterdrückung.  
-Jedoch sind wir größer als die Sonne. Wir müssen uns aber endlich wehren!  
-Das wird das Paradies sein; Ein Zustand, in dem sich der Mensch endlich über die Sonne emanzipiert hat. Man stelle sich diesen herrlichen Tag nur vor, an dem wir endlich nur noch selbst verbrennen.  
-Damit die Sonne das Fürchten vor uns lernt, werde ich als initialen Angriff mit einem Scheinwerfer eines Leopardpanzers, ich nenne ihn “Panzerstrahler”, auf die Sonne schießen. Motorisiert und mit Motion-Tracking und Anbindung ans Netz für genaue Informationen über Sonnenauf- und -untergang wird mein Scheinwerfer rund um die Uhr so gegen die Sonne vorgehen. Ein benzinbetriebener Stromgenerator sorgt für langfristige Nachhaltigkeit.  
-> /ironie
+> Wir können was sie kann, unser Licht ist besser als ihres, wir brauchen sie nicht.  
+> Lasst uns die selbe Form der Gewalt gegen sie ausüben, wie sie es gegen uns tut. Wir müssen sie mindestens genau so stören wir sie uns, nein, wir müssen noch härter sein.  
+> Die Sonne verstrahlt uns seit unfassbar langer Zeit. Ihre Anmaßung uns dadurch auch noch nötig zu sein ist blanker Hohn, gar Unterdrückung.  
+> Jedoch sind wir größer als die Sonne. Wir müssen uns aber endlich wehren!  
+> Das wird das Paradies sein; Ein Zustand, in dem sich der Mensch endlich über die Sonne emanzipiert hat. Man stelle sich diesen herrlichen Tag nur vor, an dem wir endlich nur noch selbst verbrennen.  
+> Damit die Sonne das Fürchten vor uns lernt, werde ich als initialen Angriff mit einem Scheinwerfer eines Leopardpanzers, ich nenne ihn “Panzerstrahler”, auf die Sonne schießen. Motorisiert und mit Motion-Tracking und Anbindung ans Netz für genaue Informationen über Sonnenauf- und -untergang wird mein Scheinwerfer rund um die Uhr so gegen die Sonne vorgehen. Ein benzinbetriebener Stromgenerator sorgt für langfristige Nachhaltigkeit.  
+
 
 
 ![Konzeptbild1](1.png)  
