@@ -6,7 +6,7 @@ Scheinwerfer in kardanischer Aufhängung, motorisch Betrieben, gesteuert durch M
 
 ![Konzeptbild4](4.jpg)  
   
-Veraltetes Konzept  
+Veraltetes Konzept (zynisch):  
 > Der Sonne den Krieg erklären  
 *Offensichtlicher Weise* gilt:   
 >  Wir können was sie kann, unser Licht ist besser als ihres, wir brauchen sie nicht.   
