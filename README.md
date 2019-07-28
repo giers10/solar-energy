@@ -1,6 +1,6 @@
 Ursprüngliches Konzept war ein zynisches - "Der Sonne den Krieg erklären durch Beschuss mit Licht, betrieben durch Petrolium"  
 ## UPDATE: Nicht mehr zynisch! Scheinwerfer betrieben durch Solarenergie!  
-Scheinwerfer in kardanischer Aufhängung, motorisch betrieben, gesteuert durch Mikrocontroller (Raspberry Pi) mit Motion Tracking zur Berechnung des Winkels zur Sonnenposition  
+Scheinwerfer in kardanischer Aufhängung, motorisch betrieben, gesteuert durch Mikrocontroller (Raspberry Pi) mit Motion Tracking zur Berechnung des Winkels zur Sonnenposition   
 
 ![Konzeptbild3](3.jpg)  
 
